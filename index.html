@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أركيد الكريسماس — Christmas Bazaar Arcade</title>
+    <meta
+      name="description"
+      content="مهمة إنقاذ الكريسماس وألعاب أركيد مبهجة للعب الفردي وللصحاب في بازار التكنولوجيا"
+    />
+    <meta property="og:title" content="Christmas Bazaar Arcade — أركيد الكريسماس" />
+    <meta
+      property="og:description"
+      content="مغامرة الكريسماس التفاعلية وألعاب تحدي للعب الفردي وللصحاب على نفس الجهاز"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <!-- Ambient falling snow -->
+      <div id="snow-layer" class="snow-layer" aria-hidden="true"></div>
+
+      <!-- 3-Zone Sticky Christmas Header -->
+      <header id="app-header" class="app-header">
+        <div class="header-inner">
+          <button type="button" id="brand-btn" class="brand-btn"></button>
+
+          <nav class="header-nav">
+            <button type="button" id="nav-lobby-btn" class="nav-link active"></button>
+            <button type="button" id="nav-leaderboard-btn" class="nav-link"></button>
+            <button type="button" id="nav-timer-btn" class="timer-pill" title="Session Timer">
+              <span id="nav-timer-icon" class="icon-wrap"></span>
+              <span id="header-timer-text" class="font-mono-tabular">10:00</span>
+            </button>
+            <button type="button" id="nav-audio-btn" class="nav-audio-btn">
+              <span id="nav-audio-icon" class="icon-wrap"></span>
+              <span id="nav-audio-label" class="nav-audio-label"></span>
+            </button>
+          </nav>
+
+          <div class="header-actions">
+            <button type="button" id="lang-toggle-btn" class="lang-btn"></button>
+          </div>
+        </div>
+        <div class="garland-strip" aria-hidden="true"></div>
+      </header>
+
+      <!-- Main content (always preserved underneath fullscreen session overlay) -->
+      <main id="view-host" class="app-main"></main>
+
+      <!-- Footer -->
+      <footer id="app-footer" class="app-footer"></footer>
+
+      <!-- Floating Toast -->
+      <div id="toast-host" class="toast-host" aria-live="polite"></div>
+
+      <!-- Audio & Organizer Modals -->
+      <div id="modal-host"></div>
+
+      <!-- Fullscreen Time-Up Session Lock Overlay -->
+      <div id="session-overlay-root"></div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
