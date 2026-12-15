@@ -3,7 +3,7 @@ import { escapeHtml } from './utils.js';
 
 export const GENERATED_POSTERS = {
   'escape-room': {
-    src: './assets/images/pixar_escape_village_1797360693114.jpg',
+    src: './src/assets/images/pixar_escape_village_1797360693114.jpg',
     alt: '3D Pixar Christmas Village Clock Tower Escape Room Puzzle Game',
     accent: '#E4B254',
     icon: 'keyRound',
@@ -11,7 +11,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: '٤ غرف مقفولة بالترتيب', en: '4 Sealed Chambers' },
   },
   'escape-train': {
-    src: './assets/images/pixar_escape_train_1797360693094.jpg',
+    src: './src/assets/images/pixar_escape_train_1797360693094.jpg',
     alt: '3D Pixar North Pole Express Train Escape Room Game',
     accent: '#63CBE3',
     icon: 'train',
@@ -19,7 +19,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: '٤ عربات وألغاز مشوقة', en: '4 Express Cars' },
   },
   'snow-tug': {
-    src: './assets/images/pixar_snow_tug_1797360694282.jpg',
+    src: './src/assets/images/pixar_snow_tug_1797360694282.jpg',
     alt: '3D Pixar 2-Player Snowball Tug-of-War Game between Santa and Snowman',
     accent: '#EE525F',
     icon: 'users',
@@ -27,7 +27,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: 'صاحبين على نفس الجهاز', en: '2-Player Clash' },
   },
   'gift-dash': {
-    src: './assets/images/pixar_gift_dash_1797360695910.jpg',
+    src: './src/assets/images/pixar_gift_dash_1797360695910.jpg',
     alt: '3D Pixar 3-Lane Gift Dash Arcade Racing Game',
     accent: '#32BC89',
     icon: 'users',
@@ -35,7 +35,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: 'التقط الهدايا وابعد عن الفحم', en: '3-Lane Gift Race' },
   },
   'brain-battle': {
-    src: './assets/images/pixar_brain_battle_1797360695538.jpg',
+    src: './src/assets/images/pixar_brain_battle_1797360695538.jpg',
     alt: '3D Pixar Christmas Quiz Show Buzzers and Sleigh Gift Game',
     accent: '#E4B254',
     icon: 'brain',
@@ -43,7 +43,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: '١٠ أسئلة تشحن زلاجة سانتا', en: '10 Trivia Rounds' },
   },
   'memory-masters': {
-    src: './assets/images/pixar_memory_masters_v2_1797362795398.jpg',
+    src: './src/assets/images/pixar_memory_masters_v2_1797362795398.jpg',
     alt: '3D Pixar Christmas Memory Vault Game with Cute Floating White Robot and Santa',
     accent: '#32BC89',
     icon: 'gift',
@@ -51,7 +51,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: 'طابق الكروت وافتح الخزنة', en: '4 Vault Levels' },
   },
   'spot-the-glitch': {
-    src: './assets/images/pixar_spot_glitch_1797361358885.jpg',
+    src: './src/assets/images/pixar_spot_glitch_1797361358885.jpg',
     alt: '3D Pixar Christmas Inspector Hidden Differences Detective Game',
     accent: '#EE525F',
     icon: 'search',
@@ -59,7 +59,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: 'اكشف خدع الأقزام المشاغبين', en: 'Spot All Glitches' },
   },
   'reflex-rush': {
-    src: './assets/images/pixar_reflex_rush_1797361360145.jpg',
+    src: './src/assets/images/pixar_reflex_rush_1797361360145.jpg',
     alt: '3D Pixar Rendi Reindeer Sleigh Speed Boost Game',
     accent: '#63CBE3',
     icon: 'zap',
@@ -67,7 +67,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: 'اشحن بوابات النجوم ١٠٠٪', en: 'Turbo Star Gates' },
   },
   'type-master': {
-    src: './assets/images/pixar_type_master_v2_1797362798198.jpg',
+    src: './src/assets/images/pixar_type_master_v2_1797362798198.jpg',
     alt: '3D Pixar Cute Floating White Robot Typing Santa Wish Letters Telegraph Game',
     accent: '#E4B254',
     icon: 'keyboard',
@@ -75,7 +75,7 @@ export const GENERATED_POSTERS = {
     coverHook: { ar: 'أرسل أمنيات الأطفال بسرعة', en: 'Speed Typing Run' },
   },
   'draw-guess': {
-    src: './assets/images/pixar_draw_guess_v2_1797362814358.jpg',
+    src: './src/assets/images/pixar_draw_guess_v2_1797362814358.jpg',
     alt: '3D Pixar Snowman Artist and Cute Floating White Robot Christmas Draw and Guess Studio',
     accent: '#32BC89',
     icon: 'brush',
@@ -113,7 +113,7 @@ export function renderHeroDiorama() {
   return `
     <div class="hero-diorama">
       <img
-        src="./assets/images/pixar_hero_bazaar_cute_1797361357747.jpg"
+        src="./src/assets/images/pixar_hero_bazaar_cute_1797361357747.jpg"
         alt="3D Pixar style Christmas Toy Arcade Plaza with Cute White Robot, Santa, Snowman, and Reindeer"
       />
       <div class="hero-diorama-shade" aria-hidden="true"></div>
